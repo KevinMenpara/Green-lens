@@ -8,10 +8,9 @@ const app = express();
 const port = process.env.PORT || 5000;
 
 mongoose
-  // .connect(
-  //   "mongodb+srv://aadeyshah55:yIabtOSlvWyzPH2W@cluster0.hmwo8xm.mongodb.net/"
-  // )
-  .then(console.log("MongoDB Connected Successfully"))
+  // Set MONGO_URI in the environment (see .env.example). Never commit it.
+  .connect(process.env.MONGO_URI)
+  .then(() => console.log("MongoDB Connected Successfully"))
   .catch((err) => {
     console.log(err);
   });

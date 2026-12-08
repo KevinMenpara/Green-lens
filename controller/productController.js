@@ -1,7 +1,8 @@
 const product = require(`../models/product`);
 const request = require(`request`);
 
-const accessToken = `ff6F39-Iyr3I2XhROKfUEOi9E00v-Rfax-_2Mn278mKWFq66jwPDXQ9k1_ihjuyb`;
+// Set QR_CODE_API_TOKEN in the environment (see .env.example). Never commit it.
+const accessToken = process.env.QR_CODE_API_TOKEN;
 
 const handleQRGenerator = async (req, res) => {
   try {
