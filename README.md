@@ -25,3 +25,7 @@ Green Lens is an innovative project designed to generate QR codes that provide d
 1. **Generate QR Code**: Enter the product details and environmental data into the form and click "Generate QR Code."
 2. **Scan QR Code**: Use a QR code scanner to scan the generated code and view the environmental analysis.
 
+
+## Configuration
+
+The app reads its secrets from environment variables. Copy `.env.example` and set `MONGO_URI` and `QR_CODE_API_TOKEN` in your shell or hosting provider. Never commit real values.
